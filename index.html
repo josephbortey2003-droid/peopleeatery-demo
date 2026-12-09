@@ -16,7 +16,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .disp{font-family:'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
 /* marble texture (their tables) */
-.marble{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .011' numOctaves='5' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .52  0 0 0 0 .47  0 0 0 -2.6 1.25'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23m)' opacity='.55'/%3E%3C/svg%3E");background-size:600px 600px}
+.marble{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .011' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .52  0 0 0 0 .47  0 0 0 -2.6 1.25'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23m)' opacity='.55'/%3E%3C/svg%3E");background-size:600px 600px}
 
 /* ---------- HERO: the day at PEOPLE ---------- */
 .hero{position:relative;height:100vh;height:100svh;min-height:600px;background:var(--g);color:#fff;overflow:hidden}
@@ -242,7 +242,7 @@ a{color:inherit}
 
 <section class="said marble">
  <div class="sgrid">
-  <blockquote class="q a"><p>“Awesome ambience, great food and vibes. Good for meetings, hangouts etc.”</p><footer><span class="stars">★★★★★</span> Google review</footer></blockquote>
+  <blockquote class="q a"><p>“Awesome ambience great food and vibes, good for meetings hangouts etc”</p><footer><span class="stars">★★★★★</span> Google review</footer></blockquote>
   <blockquote class="q b2"><p>“I love the atmosphere and the service.”</p><footer><span class="stars">★★★★★</span> Google review</footer></blockquote>
   <div class="score"><b>4.7</b> out of 5 from 99 Google reviews</div>
  </div>
@@ -282,13 +282,13 @@ let D=0,C=null;
 function sideFor(cat){const p=PIC[cat]||PIC[GROUPS[D][0]]||['breakfast',''];$('#sideImg').src='img/'+p[0]+'.jpg';$('#sideCap').textContent=p[1]||nice(cat)}
 function render(){const q=$('#q').value.trim().toLowerCase();
  const cats=q?MENU:MENU.filter(c=>GROUPS[D].includes(c.cat)).sort((a,b)=>GROUPS[D].indexOf(a.cat)-GROUPS[D].indexOf(b.cat));
- if(!q){$('#cats').innerHTML=cats.map(c=>`<button data-c="${esc(c.cat)}" class="${c.cat===C?'on':''}">${esc(nice(c.cat))}</button>`).join('');}
+ if(!q){if(!C||!cats.some(c=>c.cat===C))C=cats[0].cat;$('#cats').innerHTML=cats.map(c=>`<button data-c="${esc(c.cat)}" class="${c.cat===C?'on':''}">${esc(nice(c.cat))}</button>`).join('');}
  else $('#cats').innerHTML='';
  let h='';for(const c of cats){if(!q&&C&&c.cat!==C)continue;
   const its=c.items.filter(i=>!q||(i.n+' '+(i.d||'')).toLowerCase().includes(q));if(!its.length)continue;
   h+=`<div class="sect"><h3>${esc(nice(c.cat))}${c.cat==='BREAKFAST ITEMS'?'<small>8am – 1pm</small>':''}</h3>`+its.map(i=>`<div class="it"><b>${esc(i.n)}</b><span class="pr"><small>GH₵</small>${i.p}</span>${i.d?`<p>${esc(i.d.replace(/ghs/gi,'GH₵').replace(/\bGH₵\s*(\d+)/g,'$1').replace(/(\d+) GH₵/g,'GH₵$1'))}</p>`:''}</div>`).join('')+'</div>';}
  $('#list').innerHTML=h||'<p class="empty">Nothing matches that. Try another word, or ask us on WhatsApp.</p>';}
-$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=C===b.dataset.c?null:b.dataset.c;sideFor(C||GROUPS[D][0]);render()});
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=b.dataset.c;sideFor(C);render()});
 $('#q').addEventListener('input',render);
 const HERO=[[['Breakfast','till 1pm.'],'Eggs your way, shakshuka, granola bowls and good coffee on Spintex Road.','See breakfast menu'],
  [['Lunch with','your people.'],'Salads, ciabatta sandwiches, crêpes and pizza. Good for meetings and catching up.','See lunch menu'],
