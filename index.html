@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>PEOPLE Social Eatery · Breakfast, Lunch & Cocktails on Spintex Road, Accra</title>
+<meta name="description" content="PEOPLE Social Eatery, Spintex Road, Accra. Open 8am to 10pm. Breakfast till 1pm, salads, sandwiches, mains, smoothies, coffee and cocktails. Book a table on WhatsApp: 050 333 2211.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#003829;--g2:#0b4a37;--g3:#e3ece6;--cream:#f5f1e8;--paper:#fbf8f2;--terra:#c47e5c;--terra2:#e3a382;--sky:#1d4f96;--ink:#13221c;--mute:#5d6b63}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}body{margin:0;font:400 16px/1.55 'Funnel Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.disp{font-family:'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+/* marble texture (their tables) */
+.marble{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .011' numOctaves='5' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .52  0 0 0 0 .47  0 0 0 -2.6 1.25'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23m)' opacity='.55'/%3E%3C/svg%3E");background-size:600px 600px}
+
+/* ---------- HERO: the day at PEOPLE ---------- */
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;background:var(--g);color:#fff;overflow:hidden}
+.panels{display:flex;height:100%}
+.pn{position:relative;flex:1;overflow:hidden;cursor:pointer;transition:flex .8s cubic-bezier(.6,0,.2,1);border-right:1px solid rgba(255,255,255,.18)}
+.pn:last-child{border-right:0}
+.pn.on{flex:4.2;cursor:default}
+.pn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s ease,filter .8s}
+.pn:not(.on) img{filter:saturate(.75) brightness(.62)}
+.pn.on img{transform:scale(1.03)}
+.pn::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,30,22,.55) 0%,rgba(0,30,22,0) 28%,rgba(0,30,22,0) 48%,rgba(0,30,22,.82) 100%);pointer-events:none}
+.pn .tag{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:2;writing-mode:vertical-rl;rotate:180deg;font:600 22px/1 'Antonio';letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:opacity .4s}
+.pn.on .tag{opacity:0}
+.pn .tag b{color:var(--terra2);font-weight:600}
+.hcopy{position:absolute;left:clamp(20px,3.4vw,56px);right:20px;bottom:clamp(34px,7vh,80px);z-index:3;max-width:640px;pointer-events:none;transition:opacity .5s}.hcopy.fade{opacity:0}
+.hcopy>*{pointer-events:auto}
+.when{display:inline-flex;gap:10px;align-items:center;font:600 13px/1 'Funnel Sans';letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:9px 14px;border-radius:40px}
+.when i{width:8px;height:8px;border-radius:50%;background:#7fe0a8;box-shadow:0 0 0 4px rgba(127,224,168,.25)}
+.when.shut i{background:#f3a27c;box-shadow:0 0 0 4px rgba(243,162,124,.25)}
+.hcopy h1{margin:18px 0 12px;font-size:clamp(54px,8.6vw,124px)}
+.hcopy h1 span{display:block}
+.hcopy p{margin:0 0 24px;font-size:clamp(16px,1.5vw,19px);max-width:470px;color:#eef3ef}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;font:700 15px/1 'Funnel Sans';text-decoration:none;border:0;cursor:pointer;border-radius:3px}
+.b.w{background:#fff;color:var(--g)}
+.b.t{background:var(--terra);color:#fff}
+.b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.b:hover{filter:brightness(1.07)}
+.top{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,4vw,60px)}
+.top img{width:clamp(150px,15vw,210px)}
+.top nav{display:flex;gap:26px;font:600 14px 'Funnel Sans';letter-spacing:.06em;text-transform:uppercase}
+.top nav a{text-decoration:none;opacity:.9}.top nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.daytabs{display:none}
+
+/* ---------- facts ribbon ---------- */
+.rib{background:var(--terra);color:#fff;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 34px;padding:16px 20px;font:600 15px 'Funnel Sans'}
+.rib span{display:flex;align-items:center;gap:8px}.rib svg{width:17px;height:17px}
+
+/* ---------- MENU ---------- */
+.menu{padding:clamp(60px,9vw,120px) clamp(18px,4vw,60px)}
+.mh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;max-width:1240px;margin:0 auto 34px}
+.mh h2{margin:0;font-size:clamp(46px,7vw,92px);color:var(--g)}
+.mh h2 em{font-style:normal;color:var(--terra)}
+.mh p{margin:6px 0 0;max-width:420px;color:var(--mute)}
+.daysw{display:flex;background:#fff;border:1.5px solid var(--g);border-radius:40px;padding:4px}
+.daysw button{font:700 14px 'Funnel Sans';border:0;background:none;padding:11px 18px;border-radius:40px;cursor:pointer;color:var(--g)}
+.daysw button.on{background:var(--g);color:#fff}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:44px;max-width:1240px;margin:0 auto}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.cats button{font:600 13px 'Funnel Sans';letter-spacing:.05em;text-transform:uppercase;border:1.5px solid #c9d3cc;background:var(--paper);color:var(--g);padding:9px 13px;border-radius:3px;cursor:pointer}
+.cats button.on{background:var(--g);border-color:var(--g);color:#fff}
+.find{display:flex;align-items:center;gap:10px;background:#fff;border-bottom:2px solid var(--g);padding:12px 14px;margin-bottom:12px}
+.find input{flex:1;border:0;font:500 16px 'Funnel Sans';outline:none;background:none;color:var(--ink)}
+.sect h3{font:700 30px/1 'Antonio';text-transform:uppercase;color:var(--g);margin:28px 0 4px;display:flex;align-items:baseline;gap:12px}
+.sect h3 small{font:500 13px 'Funnel Sans';color:var(--terra);text-transform:none}
+.it{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:13px 0;border-bottom:1px dashed #cfd7d1}
+.it b{font-weight:600;font-size:17px}
+.it .pr{font:600 20px 'Antonio';color:var(--g);white-space:nowrap}
+.it .pr small{font:500 12px 'Funnel Sans';color:var(--mute);margin-right:3px}
+.it p{grid-column:1/-1;margin:0;font-size:14px;color:var(--mute);max-width:640px}
+.empty{padding:30px 0;color:var(--mute)}
+.side{position:sticky;top:24px;align-self:start}
+.side figure{margin:0;position:relative;border-radius:180px 180px 4px 4px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 24px 60px -30px rgba(0,40,28,.6)}
+.side figure img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.side figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 18px;background:linear-gradient(transparent,rgba(0,30,22,.85));color:#fff;font:600 15px 'Funnel Sans'}
+.side .note{margin-top:16px;font-size:14px;color:var(--mute)}
+.side .note a{color:var(--g);font-weight:700}
+
+/* ---------- BOOK: the reserved card ---------- */
+.book{background:var(--g);color:#fff;padding:clamp(60px,9vw,120px) clamp(18px,4vw,60px);position:relative;overflow:hidden}
+.book::before{content:"PEOPLE";position:absolute;right:-2vw;top:-4vw;font:700 clamp(160px,26vw,380px)/1 'Antonio';color:rgba(255,255,255,.04);pointer-events:none}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;max-width:1180px;margin:0 auto;align-items:center;position:relative}
+.book h2{font-size:clamp(46px,6.4vw,84px);margin:0 0 14px}
+.book h2 em{font-style:normal;color:var(--terra2)}
+.book .lead{color:#cfe0d6;max-width:460px;margin:0 0 28px}
+.f label{display:block;font:600 12px 'Funnel Sans';letter-spacing:.12em;text-transform:uppercase;color:#a9c4b6;margin:18px 0 8px}
+.f input{width:100%;background:transparent;border:0;border-bottom:1.5px solid rgba(255,255,255,.45);color:#fff;font:500 18px 'Funnel Sans';padding:8px 0;outline:none;color-scheme:dark}
+.f input:focus{border-color:var(--terra2)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 14px 'Funnel Sans';background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);padding:9px 14px;border-radius:40px;cursor:pointer}
+.chips button.on{background:#fff;color:var(--g);border-color:#fff}
+.f .b{margin-top:28px}
+/* the table tent */
+.tent{perspective:1200px;display:flex;justify-content:center}
+.card{width:min(420px,100%);aspect-ratio:4/5;background:var(--paper);color:var(--g);border-radius:4px;padding:38px 34px;display:flex;flex-direction:column;justify-content:space-between;transform:rotateX(8deg) rotateZ(-2.5deg);box-shadow:0 40px 70px -30px rgba(0,0,0,.6),0 2px 0 #d9d2c3;position:relative}
+.card::after{content:"";position:absolute;left:8%;right:8%;bottom:-16px;height:16px;background:#d8d0bf;border-radius:0 0 6px 6px;transform:skewX(-8deg);z-index:-1}
+.card .lg{width:150px}
+.card .rs{font:700 clamp(44px,6vw,64px)/.9 'Antonio';text-transform:uppercase;letter-spacing:.02em}
+.card .for{font:500 15px 'Funnel Sans';color:var(--mute);margin-top:12px}
+.card .who{font:700 30px/1.1 'Antonio';text-transform:uppercase;border-bottom:2px dotted var(--g);padding-bottom:6px;min-height:40px;word-break:break-word}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:18px 0 0;font-size:15px}
+.card dt{font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--terra);padding-top:3px}
+.card dd{margin:0;font-weight:600}
+
+/* ---------- reviews ---------- */
+.said{padding:clamp(60px,8vw,110px) clamp(18px,4vw,60px)}
+.sgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;max-width:1180px;margin:0 auto;align-items:stretch}
+.q{margin:0;padding:clamp(28px,4vw,52px);border-radius:4px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.q p{margin:0;font:600 clamp(28px,3.4vw,46px)/1.08 'Antonio';text-transform:uppercase}
+.q.a{background:var(--terra);color:#fff}
+.q.b2{background:#fff;color:var(--g);border:1.5px solid var(--g)}
+.q.b2 p{font-size:clamp(24px,2.6vw,34px)}
+.q footer{font:600 14px 'Funnel Sans';display:flex;align-items:center;gap:10px}
+.stars{color:#f2c94c;letter-spacing:2px}
+.q.b2 .stars{color:#d9a21b}
+.score{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px;font:600 16px 'Funnel Sans';color:var(--g)}
+.score b{font:700 44px/1 'Antonio'}
+
+/* ---------- merch ---------- */
+.merch{padding:0 clamp(18px,4vw,60px) clamp(60px,8vw,110px)}
+.mwrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:18px;align-items:end}
+.mwrap figure{margin:0;overflow:hidden;border-radius:4px}
+.mwrap figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.mwrap .mid{background:var(--sky);color:#fff;padding:34px;border-radius:4px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.mid h2{font-size:clamp(40px,4.8vw,64px);margin:0 0 12px}
+.mid p{margin:0;color:#dbe6f6}
+
+/* ---------- visit ---------- */
+.visit{display:grid;grid-template-columns:1fr 1fr;min-height:560px;background:#fff}
+.visit .ph{position:relative}.visit .ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.vtxt{padding:clamp(40px,6vw,80px)}
+.vtxt h2{font-size:clamp(44px,5.6vw,76px);color:var(--g);margin:0 0 22px}
+.vtxt dl{display:grid;grid-template-columns:110px 1fr;gap:14px;margin:0 0 26px;font-size:17px}
+.vtxt dt{font:700 13px 'Funnel Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--terra);padding-top:4px}
+.vtxt dd{margin:0}
+.vtxt .btns .b.g{background:var(--g);color:#fff}
+.vtxt .btns .b.l{background:var(--g3);color:var(--g)}
+.map{margin-top:26px;border:0;width:100%;height:220px;filter:grayscale(.35)}
+.end{background:var(--g);color:#fff;text-align:center;padding:60px 20px 40px}
+.end img{width:min(560px,80vw);margin:0 auto 18px}
+.end p{margin:0;color:#a9c4b6;font-size:14px}
+.mbar{display:none}
+
+@media (max-width:900px){
+ .top nav{display:none}
+ .panels{display:block;position:absolute;inset:0}
+ .pn{position:absolute;inset:0;opacity:0;transition:opacity .6s;border:0}
+ .pn.on{opacity:1}
+ .pn .tag{display:none}
+ .daytabs{display:flex;position:absolute;z-index:4;top:84px;left:16px;right:16px;gap:6px}
+ .daytabs button{min-width:0}
+ .daytabs button{flex:1;font:700 13px 'Funnel Sans';letter-spacing:.04em;padding:10px 4px;border-radius:40px;border:1.5px solid rgba(255,255,255,.55);background:rgba(0,40,28,.25);color:#fff;backdrop-filter:blur(4px)}
+ .daytabs button.on{background:#fff;color:var(--g);border-color:#fff}
+ .hcopy{left:20px;right:20px;bottom:100px}
+ .hcopy h1{font-size:clamp(50px,15vw,84px)}
+ .mgrid,.bgrid,.sgrid,.visit{grid-template-columns:1fr}
+ .side{position:relative;top:0;order:-1}
+ .side figure{aspect-ratio:16/11;border-radius:120px 120px 4px 4px}
+ .tent{order:-1}.card{aspect-ratio:auto;min-height:420px}
+ .mwrap{grid-template-columns:1fr 1fr}.mwrap .mid{grid-column:1/-1;order:-1}
+ .visit .ph{min-height:340px;position:relative}
+ .mbar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:50;gap:8px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.3))}
+ .mbar a{flex:1;text-align:center;padding:15px;font:700 15px 'Funnel Sans';text-decoration:none;border-radius:3px}
+ .mbar .x{background:var(--g);color:#fff}.mbar .y{background:var(--paper);color:var(--g)}
+ .row2{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){.daysw button{padding:10px 12px;font-size:13px}.vtxt dl{grid-template-columns:90px 1fr}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+ <div class="top"><img src="img/logo-white.png" alt="PEOPLE Social Eatery">
+  <nav><a href="#menu">Menu</a><a href="#book">Book a table</a><a href="#visit">Find us</a></nav></div>
+ <div class="daytabs" role="tablist"><button data-d="0">Morning</button><button data-d="1">Afternoon</button><button data-d="2">Evening</button></div>
+ <div class="panels">
+  <div class="pn" data-d="0"><img src="img/breakfast.jpg" alt="English breakfast, croissants and cappuccino at PEOPLE"><span class="tag"><b>8 am</b> · Breakfast</span></div>
+  <div class="pn" data-d="1"><img src="img/sandwiches.jpg" alt="Sandwiches served at PEOPLE" style="object-position:50% 60%"><span class="tag"><b>1 pm</b> · Lunch</span></div>
+  <div class="pn" data-d="2"><img src="img/steak.jpg" alt="A main course with fries at PEOPLE" style="object-position:50% 55%"><span class="tag"><b>7 pm</b> · Dinner</span></div>
+ </div>
+ <div class="hcopy">
+  <span class="when" id="when"><i></i><em id="whenTxt" style="font-style:normal">Open 8am – 10pm</em></span>
+  <h1 class="disp" id="hl"><span>Breakfast</span><span>till 1pm.</span></h1>
+  <p id="hp">Eggs your way, shakshuka, granola bowls and good coffee on Spintex Road.</p>
+  <div class="btns"><a class="b w" href="#book">Book a table</a><a class="b o" href="#menu" id="hmenu">See breakfast menu</a></div>
+ </div>
+</header>
+
+<div class="rib">
+ <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Spintex Road, Accra</span>
+ <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Open 8am – 10pm</span>
+ <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>4.7 on Google · 99 reviews</span>
+</div>
+
+<section class="menu marble" id="menu">
+ <div class="mh">
+  <div><h2 class="disp">The menu, <em>with prices.</em></h2><p>All {N} dishes and drinks from our menu, so you can decide before you come. Prices in Ghana cedis.</p></div>
+  <div class="daysw" id="daysw"><button data-d="0">Morning</button><button data-d="1">Lunch & dinner</button><button data-d="2">Drinks</button></div>
+ </div>
+ <div class="mgrid">
+  <div>
+   <div class="find"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003829" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="Find a dish: halloumi, salmon, mocha…" aria-label="Search the menu"></div>
+   <div class="cats" id="cats"></div>
+   <div id="list"></div>
+  </div>
+  <aside class="side"><figure><img id="sideImg" src="img/breakfast.jpg" alt=""><figcaption id="sideCap">Breakfast is served 8am – 1pm</figcaption></figure>
+   <p class="note">Want something not on the list, or a big table? <a href="#book">Ask us on WhatsApp</a>.</p></aside>
+ </div>
+</section>
+
+<section class="book" id="book">
+ <div class="bgrid">
+  <div>
+   <h2 class="disp">A table for <em>your people.</em></h2>
+   <p class="lead">Breakfast meeting, birthday, or just catching up. Fill this in and it goes straight to our WhatsApp.</p>
+   <form class="f" id="bf">
+    <label for="nm">Name on the table</label><input id="nm" placeholder="Your name" autocomplete="name">
+    <div class="row2"><div><label for="dt">Date</label><input id="dt" type="date"></div><div><label for="tm">Time</label><input id="tm" type="time" min="08:00" max="21:30" value="12:30"></div></div>
+    <label>How many people</label><div class="chips" id="ppl"><button type="button">2</button><button type="button" class="on">4</button><button type="button">6</button><button type="button">8+</button></div>
+    <label>What's the occasion</label><div class="chips" id="occ"><button type="button" class="on">Hangout</button><button type="button">Breakfast</button><button type="button">Work meeting</button><button type="button">Birthday</button></div>
+    <button class="b t" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>Send on WhatsApp</button>
+   </form>
+  </div>
+  <div class="tent"><div class="card" aria-live="polite">
+   <img class="lg" src="img/logo-green.png" alt="">
+   <div><div class="rs">Reserved</div><div class="for">for</div><div class="who" id="cWho">Your name</div>
+    <dl><dt>Date</dt><dd id="cDt">Pick a day</dd><dt>Time</dt><dd id="cTm">12:30</dd><dt>Guests</dt><dd id="cP">4 people</dd><dt>For</dt><dd id="cO">Hangout</dd></dl></div>
+  </div></div>
+ </div>
+</section>
+
+<section class="said marble">
+ <div class="sgrid">
+  <blockquote class="q a"><p>“Awesome ambience, great food and vibes. Good for meetings, hangouts etc.”</p><footer><span class="stars">★★★★★</span> Google review</footer></blockquote>
+  <blockquote class="q b2"><p>“I love the atmosphere and the service.”</p><footer><span class="stars">★★★★★</span> Google review</footer></blockquote>
+  <div class="score"><b>4.7</b> out of 5 from 99 Google reviews</div>
+ </div>
+</section>
+
+<section class="merch marble">
+ <div class="mwrap">
+  <figure><img src="img/cup.jpg" alt="PEOPLE of ACCRA travel cup"></figure>
+  <div class="mid"><h2 class="disp">People of Accra</h2><p>Our own tees, bottles and cups. Ask about them at the counter, or send us a message to check what's in stock.</p></div>
+  <figure><img src="img/bottle.jpg" alt="PEOPLE of ACCRA water bottle"></figure>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="ph"><img src="img/shopfront.jpg" alt="The PEOPLE Social Eatery shopfront on Spintex Road" style="object-position:50% 40%"></div>
+ <div class="vtxt">
+  <h2 class="disp">Come through.</h2>
+  <dl><dt>Where</dt><dd>Spintex Road, Accra</dd><dt>Hours</dt><dd>8:00am – 10:00pm<br><span style="color:var(--mute);font-size:15px">Breakfast menu 8am – 1pm</span></dd><dt>Call</dt><dd><a href="tel:+233503332211">050 333 2211</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/peoplesocialeatery/" target="_blank" rel="noopener">@peoplesocialeatery</a></dd></dl>
+  <div class="btns"><a class="b g" href="https://www.google.com/maps/search/?api=1&query=PEOPLE+social+eatery+Spintex+Rd+Accra" target="_blank" rel="noopener">Get directions</a><a class="b l" href="https://wa.me/233503332211" target="_blank" rel="noopener">WhatsApp us</a></div>
+  <iframe class="map" loading="lazy" title="Map to PEOPLE Social Eatery" src="https://www.google.com/maps?q=PEOPLE+social+eatery+Spintex+Rd+Accra&output=embed"></iframe>
+ </div>
+</section>
+
+<footer class="end"><img src="img/logo-white.png" alt="PEOPLE Social Eatery"><p>Where every meal is a celebration of connection, nourishment, and community.</p></footer>
+<div class="mbar"><a class="y" href="#menu">Menu</a><a class="x" href="#book">Book a table</a></div>
+
+<script>
+(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const MENU=[{"cat": "BREAKFAST ITEMS", "note": "Available from 8:00 am till 1:00 pm · Eggs your way (your choice of hash browns or toasted bread)", "items": [{"n": "Scrambled Eggs", "p": 100}, {"n": "Sunny Side Up", "p": 100}, {"n": "Plain Omelette", "p": 110, "d": "Tomatoes, onions · Add: cheese 40 ghs, mushrooms 40 ghs"}, {"n": "English Breakfast", "p": 170, "d": "A hearty classic with sausages, eggs (your style), grilled tomatoes, mushrooms and baked beans"}, {"n": "Mediterranean Platter", "p": 290, "d": "Thyme flat bread, labneh platter, grilled halloumi, tomatoes, mint and cucumbers"}, {"n": "Labneh Platter", "p": 140, "d": "Platter of labneh, served with pita bread, tomatoes, mint and cucumbers"}, {"n": "Eggs Benedict", "p": 140}, {"n": "Smoked Salmon Benedict", "p": 280}, {"n": "Mushroom Croissant", "p": 130, "d": "Stuffed with creamy scrambled eggs, topped with parmesan mushrooms"}, {"n": "Shakshuka", "p": 130, "d": "Baked eggs nestled in a rich spicy tomato sauce topped with feta cheese"}, {"n": "Sweet Berry Waffle", "p": 130}, {"n": "Croissant Basket", "p": 140, "d": "Assortment of mini pastries · Yogurt granola bowls · Mix your own bowl with the following options: · Extra fruits: 10 ghs each apple/pineapple/orange/banana"}, {"n": "Honey Nut Granola", "p": 110, "d": "1 fruit of choice: apple, pineapple, orange, banana"}, {"n": "Choco Granola", "p": 120, "d": "1 fruit of choice: apple, pineapple, orange, banana"}]}, {"cat": "CHIA PUDDINGS", "note": "", "items": [{"n": "Verry Berry Chia", "p": 120, "d": "Almond milk, yogurt, honey nut granola & berries"}, {"n": "Peanut Butter Chia", "p": 130, "d": "Almond milk, berry compote, chocolate granola peanut butter sauce"}, {"n": "Mango Chia", "p": 130, "d": "Almond milk, fresh mango puree, honey nut granola, coconut chips"}]}, {"cat": "STARTERS", "note": "", "items": [{"n": "Edamame", "p": 100}, {"n": "Shrimpylicious", "p": 190, "d": "Fried shrimp balls served with gochujang aioli"}, {"n": "Jollof Balls", "p": 140, "d": "Crispy rice balls infused with jollof spices, filled with cheese, and topped with fried plantain"}, {"n": "Crispy Chicken Tenders", "p": 150, "d": "Deep-fried chicken breast served with a creamy feta dressing"}, {"n": "Halloumi Bites", "p": 140, "d": "Deep fried halloumi cheese served with special homemade sauce"}, {"n": "Roasted Corn On The Cob", "p": 100, "d": "Spiced & glazed with a side of siracha mayo"}, {"n": "Mini Burgers", "p": 130, "d": "Burger patty, cocktail sauce, and cheese"}, {"n": "Mushroom Sliders", "p": 110, "d": "Deep-fried mushrooms served with spicy mayo"}, {"n": "Melanzane", "p": 200, "d": "Oven-baked eggplant, with mozzarella, parmesan and tomato sauce"}, {"n": "Shrimp Pops", "p": 230, "d": "Crispy fried shrimps served with spicy sauce"}, {"n": "Truffle Fries", "p": 100, "d": "French fries, truffle oil, parmesan"}]}, {"cat": "WINGS", "note": "", "items": [{"n": "Fried Chicken Wings", "p": 150, "d": "6 pcs of fried chicken wings served with your choice of ranch dip / bbq / buffalo"}, {"n": "Truffle Parmesan Wings", "p": 200, "d": "6 pcs of fried chicken wings with parmesan and truffle paste"}, {"n": "Gochujang Glaze Wings", "p": 170, "d": "6 pcs of grilled chicken wings mixed with our special gochujang dressing"}, {"n": "Cajun Spice Wings", "p": 160, "d": "6 pcs of fried glazed chicken wings  with special cajun sauce"}]}, {"cat": "SALADS", "note": "", "items": [{"n": "Prime Beef Salad", "p": 300, "d": "Sliced beef, arugula, edamame, crispy onions, cabbage, carrots, cucumber,sesame seeds, parsley and soy ginger dressing"}, {"n": "Niçoise Salad", "p": 230, "d": "Mixed lettuce topped with tuna, cucumber, gherkins, boiled potatoes, green beans, anchovies, cherry tomatoes, corn and eggs, served with lemon mayo dressing"}, {"n": "Surfers Bowl", "p": 230, "d": "Mixed greens, white and red cabbage, shrimps, peanuts served with spicy lemon dressing"}, {"n": "Chicken Caeser", "p": 190, "d": "Chicken breast, croutons, romain lettuce, iceberg, parmesan cheese, caeser dressing"}, {"n": "Chef Salad", "p": 220, "d": "Crispy iceberg lettuce, topped with sliced smoked turkey, hard boiled egg, corn, tomatoes, mozzarella cheese served with mayo dressing"}, {"n": "Smoked Salmon", "p": 230, "d": "Smoked salmon, mixed greens, avocado, pomegranate and lemon oil dressing"}, {"n": "Protein Power Bowl", "p": 200, "d": "Lettuce, chicken, quinoa, roasted pumpkins, roasted almonds, goat cheese, dates and balsamic vinaigrette dressing"}, {"n": "Falafel Salad", "p": 200, "d": "Crispy falafel served over a zesty fattoush salad with fresh vegetables, toasted pita, and sumac-lemon dressing."}, {"n": "Fresh Mozzarella  Salad", "p": 240, "d": "Mini mozzarella, cherry tomatoes, basil served with pesto dressing"}, {"n": "Feta & Beetroot Salad", "p": 200, "d": "Mixed lettuce with roasted beetroot, feta cheese, walnuts, cherry tomatoes, and orange, tossed in citrus dressing."}, {"n": "Summer Halloumi", "p": 190, "d": "Mixed greens, white cabbage, grilled halloumi, apple, orange and spicy ginger dressing"}]}, {"cat": "SANDWICHES", "note": "", "items": [{"n": "Light Chicken Sandwich", "p": 180, "d": "Grilled chicken breast paired with honey mustard sauce, fresh rocket, tomatoes, and pickles, served on a wholesome multi-seed baguette."}, {"n": "Chicken Sandwich", "p": 180, "d": "Grilled chicken breast in a ciabatta bread served with cheese, chimichurri and garlic mayo"}, {"n": "Crispy Chicken Ceaser", "p": 180, "d": "Crispy chicken breast, romaine lettuce,  parmesan, and a drizzle of classic caesar dressing in a multi-cereal bread"}, {"n": "Chicken Avocado", "p": 180, "d": "Chicken breast, avocado, mustard sauce, cheese served in ciabatta bread"}, {"n": "Steak Sandwich", "p": 190, "d": "Sirloin beef with mixed bell peppers, onions, mozzarella cheese and spicy mayo, served in white multi-cereal bread"}, {"n": "Roast Beef Sandwich", "p": 190, "d": "Roast beef served with mayo-mustard, pickles, and tomatoes in a white ciabatta bread"}, {"n": "Bresaola Sandwich", "p": 200, "d": "Bresaola, rocket, guacamole, parmesan cheese served in ciabatta bread"}, {"n": "Turkey Cheese Sandwich", "p": 180, "d": "Turkey, mozzarella cheese, lettuce, tomatoes, dijon mayo served in ciabatta bread"}, {"n": "Tuna Melt", "p": 180, "d": "Tuna mixed with mayo and smoked paprika, fresh lettuce and mozzarella cheese in a toasted ciabatta bread"}, {"n": "Halloumi Sandwich", "p": 160, "d": "Grilled halloumi, pesto sauce, sun-dried tomatoes, arugula served in multi-cereal bread"}, {"n": "Smoked Salmon Toast", "p": 230, "d": "Smoked salmon, herb cream cheese, cucumber and lemon served on a sourdough bread"}, {"n": "Avocado Toast", "p": 150, "d": "Mashed avocado, poached eggs, hollandaise sauce served on a ciabatta bread"}]}, {"cat": "CREPES", "note": "", "items": [{"n": "Kwame", "p": 150, "d": "Thinly sliced turkey breast and melted mozzarella cheese wrapped in lightly toasted crepe dough."}, {"n": "Kwabena", "p": 180, "d": "Tender grilled chicken breast, creamy béchamel sauce & aged parmesan, wrapped in a toasted crêpe"}, {"n": "Ama", "p": 150, "d": "Nutella hazelnut spread and fresh sliced banana, folded in a golden, lightly toasted crêpe"}]}, {"cat": "PIZZA", "note": "", "items": [{"n": "Pepperoni Pizza", "p": 200, "d": "Classic pizza topped with melted mozzarella and spicy pepperoni slices."}, {"n": "Margherita Pizza", "p": 170, "d": "Classic tomato sauce, fresh mozzarella, basil, and a drizzle of olive oil on a hand-toassed crust"}]}, {"cat": "MAIN COURSES", "note": "", "items": [{"n": "Beef Filet", "p": 550, "d": "Beef tenderloin served with a choice of pepper or mushroom sauce"}, {"n": "Lamb Racks", "p": 600, "d": "Grilled lamb racks served with miso-glazed eggplant and tahini sauce, garnished with feta cheese and cherry tomatoes"}, {"n": "Golden Flame Chicken", "p": 220, "d": "Sliced grilled chicken breast served with pesto creamy sauce"}, {"n": "Sea Bass", "p": 400, "d": "Grilled sea bass served with meuniere sauce"}, {"n": "Grilled Salmon", "p": 450, "d": "Grilled salmon served with herb sauce, garnished with spiced couscous"}, {"n": "Chicken Burger", "p": 220, "d": "Grilled chicken breast with emmental cheese, roasted onion mayo, tomatoes, herb coleslaw, pickled jalapeño, and crispy  onions. served with french fries."}, {"n": "Classic Burger", "p": 210, "d": "Burger patty served with french fries and coleslaw · Customize your burger with the following toppings and sauces: · Lettuce, pickles, tomatoes, onions · Sauces: cocktail or ketchup"}, {"n": "Penne Alfredo", "p": 230, "d": "Penne pasta in a creamy mushroom sauce"}, {"n": "Penne Pomodoro", "p": 190, "d": "Penne pasta in a creamy rich tomato sauce"}]}, {"cat": "SIDES", "note": "", "items": [{"n": "Sweet Potatoes", "p": 70}, {"n": "Mashed Potatoes", "p": 60}, {"n": "French Fries", "p": 50}, {"n": "Xo Fried Rice", "p": 60}, {"n": "Steamed Rice", "p": 50}, {"n": "Grilled Vegetables", "p": 55}, {"n": "Steamed Vegetables", "p": 50}]}, {"cat": "DESSERTS", "note": "", "items": [{"n": "Cheesecake", "p": 140}, {"n": "Date Cake", "p": 130}, {"n": "Pain Perdu", "p": 140}, {"n": "Fruit Salad", "p": 110}, {"n": "Biscoff Tiramisu", "p": 170}, {"n": "Beetroot Brownie", "p": 130}, {"n": "Ice Cream (Per Scoop)", "p": 30, "d": "Dark chocolate, vanilla, strawberry, rum & raisin, salted caramel, lemon, peach & mango"}]}, {"cat": "WATER & SPARKLING", "note": "", "items": [{"n": "Water Big", "p": 50}, {"n": "Water Small", "p": 25}, {"n": "Sparkling Water Big", "p": 60}, {"n": "Sparkling Water Small", "p": 40}, {"n": "Coke", "p": 40}, {"n": "Diet Coke", "p": 45}, {"n": "Sprite", "p": 40}, {"n": "Fanta", "p": 40}, {"n": "Ginger Ale", "p": 45}, {"n": "Tonic", "p": 45}, {"n": "Soda", "p": 45}, {"n": "Lemon Ice Tea", "p": 90}, {"n": "Peach Ice Tea", "p": 90}]}, {"cat": "JUICES", "note": "", "items": [{"n": "Orange Juice", "p": 50}, {"n": "Pineapple Juice", "p": 50}, {"n": "Cranberry Juice", "p": 50}, {"n": "Apple Juice", "p": 50}, {"n": "Mango Juice", "p": 50}]}, {"cat": "MOCKTAILS", "note": "", "items": [{"n": "Virgin Colada", "p": 110}, {"n": "Virgin Mojito", "p": 110}, {"n": "Virgin Aperol Sprtiz", "p": 110}]}, {"cat": "PEOPLE' SMOOTHIES", "note": "", "items": [{"n": "Popeye", "p": 130, "d": "Spinach, avocado, cucumber, banana, green apple"}, {"n": "Berry White", "p": 130, "d": "Beetroot, mixed berries, banana, pineapple, chia seeds"}, {"n": "Spiced Sunshine", "p": 130, "d": "Carrots, orange juice, ginger, mango juice, almond milk, banana"}]}, {"cat": "POWER SHOT", "note": "", "items": [{"n": "Vitamin Vault", "p": 30, "d": "Green apple, cucumber, spinach, lemon juice, ginger"}, {"n": "Glow Shot", "p": 30, "d": "Orange, carrot, apple, strawberry, lemon juice, celery"}, {"n": "Un-Beet-Able", "p": 30, "d": "Apples, beetroot, orange, lemon juice and carrots"}]}, {"cat": "COFFEE & CO", "note": "", "items": [{"n": "Espresso", "p": 35}, {"n": "Double Espresso", "p": 55}, {"n": "Cappuccino", "p": 60}, {"n": "Caffe Latte", "p": 60}, {"n": "Americano", "p": 40}, {"n": "Chai Tea Latte", "p": 60}, {"n": "Matcha Latte", "p": 70}, {"n": "Hot Chocolate", "p": 60}, {"n": "Caramel Macchiato", "p": 70}, {"n": "Mocha", "p": 90}, {"n": "Double Mocha", "p": 90}, {"n": "Baileys Macchiato", "p": 100}, {"n": "Coffee & Cream", "p": 100}]}, {"cat": "COLD COFFEE", "note": "", "items": [{"n": "Iced Americano", "p": 40}, {"n": "Iced Latte", "p": 60}, {"n": "Coffee Frappuccino", "p": 60}, {"n": "Mocha Frappuccino", "p": 70}, {"n": "Banoffee Coffee Frappuccino", "p": 100}, {"n": "White Chocolate Chip Frappuccino", "p": 100}, {"n": "Double Shot Shaken", "p": 100}, {"n": "Cold Coffee Milkshake", "p": 100}]}, {"cat": "COCKTAILS", "note": "", "items": [{"n": "Moscow Mule", "p": 130}, {"n": "Aperol Spritz", "p": 130}, {"n": "Cosmopolitan", "p": 130}, {"n": "Bloody Mary", "p": 130}, {"n": "Espresso Martini", "p": 130}, {"n": "Negroni", "p": 130}, {"n": "Pina Colada", "p": 130}, {"n": "Strawberry Daiquiri", "p": 130}, {"n": "Mojito", "p": 130}, {"n": "Margarita", "p": 130}, {"n": "Strawberry Margarita", "p": 130}, {"n": "Old Fashioned", "p": 130}, {"n": "Whisky Sour", "p": 130}]}, {"cat": "SIGNATURE COCKTAILS", "note": "", "items": [{"n": "Tipsy Sip", "p": 150}, {"n": "Tropical Island", "p": 150}, {"n": "Green Fiz", "p": 150}, {"n": "Pretty Lady", "p": 150}]}, {"cat": "CHAMPAGNE", "note": "", "items": [{"n": "Veuve Cliquot", "p": 2000}, {"n": "Moet Nectar Rose", "p": 2600}]}, {"cat": "WHITE WINE", "note": "", "items": [{"n": "Pinot Grigio", "p": 500}, {"n": "Sancerre", "p": 850}, {"n": "Chardonnay Lindeman", "p": 540}]}, {"cat": "RED WINE", "note": "", "items": [{"n": "Chocolate Block", "p": 1000}, {"n": "Giacondi Montepulciano", "p": 500}, {"n": "Lindeman Cabernet", "p": 540}, {"n": "Terrazas Malbec", "p": 900}]}, {"cat": "ROSE", "note": "", "items": [{"n": "Gris Blanc", "p": 530}, {"n": "Whispering Angel", "p": 900}]}, {"cat": "SWEET WINE", "note": "", "items": [{"n": "Moskatto Red", "p": 500}, {"n": "Moskatto White", "p": 500}]}, {"cat": "BEER", "note": "", "items": [{"n": "Club", "p": 40}, {"n": "Budweiser", "p": 50}, {"n": "Corona", "p": 50}, {"n": "Stella", "p": 50}]}, {"cat": "PROSECCO", "note": "", "items": [{"n": "Barone Montalto", "p": 700}]}, {"cat": "COGNAC", "note": "", "items": [{"n": "Btl Hennessy Vsop", "p": 3700}, {"n": "Shot Hennessy Vsop", "p": 150}, {"n": "Btl Hennessy Vs", "p": 2200}, {"n": "Shot Hennessy Vs", "p": 120}, {"n": "Btl Hennessy Xo", "p": 6900}, {"n": "Shot Hennessy Xo", "p": 370, "d": "Powered by imenupro"}]}];
+const GROUPS=[['BREAKFAST ITEMS','CHIA PUDDINGS','COFFEE & CO','COLD COFFEE',"PEOPLE' SMOOTHIES",'POWER SHOT','JUICES'],
+ ['STARTERS','WINGS','SALADS','SANDWICHES','CREPES','PIZZA','MAIN COURSES','SIDES','DESSERTS'],
+ ['SIGNATURE COCKTAILS','COCKTAILS','MOCKTAILS','WATER & SPARKLING','CHAMPAGNE','PROSECCO','WHITE WINE','RED WINE','ROSE','SWEET WINE','BEER','COGNAC']];
+const PIC={'BREAKFAST ITEMS':['breakfast','Breakfast is served 8am – 1pm'],'STARTERS':['tenders','Crispy chicken tenders'],'SANDWICHES':['sandwiches','Sandwiches on ciabatta & multi-seed'],'MAIN COURSES':['steak','Mains, from GH₵190'],'COFFEE & CO':['cup','Coffee & co'],'SALADS':['trays','Fresh from the kitchen'],'COCKTAILS':['interior','Evenings at PEOPLE'],'SIGNATURE COCKTAILS':['interior','Evenings at PEOPLE']};
+const nice=s=>s.toLowerCase().replace(/(^|[\s(&'])\S/g,m=>m.toUpperCase()).replace("People' ","PEOPLE ");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D=0,C=null;
+function sideFor(cat){const p=PIC[cat]||PIC[GROUPS[D][0]]||['breakfast',''];$('#sideImg').src='img/'+p[0]+'.jpg';$('#sideCap').textContent=p[1]||nice(cat)}
+function render(){const q=$('#q').value.trim().toLowerCase();
+ const cats=q?MENU:MENU.filter(c=>GROUPS[D].includes(c.cat)).sort((a,b)=>GROUPS[D].indexOf(a.cat)-GROUPS[D].indexOf(b.cat));
+ if(!q){$('#cats').innerHTML=cats.map(c=>`<button data-c="${esc(c.cat)}" class="${c.cat===C?'on':''}">${esc(nice(c.cat))}</button>`).join('');}
+ else $('#cats').innerHTML='';
+ let h='';for(const c of cats){if(!q&&C&&c.cat!==C)continue;
+  const its=c.items.filter(i=>!q||(i.n+' '+(i.d||'')).toLowerCase().includes(q));if(!its.length)continue;
+  h+=`<div class="sect"><h3>${esc(nice(c.cat))}${c.cat==='BREAKFAST ITEMS'?'<small>8am – 1pm</small>':''}</h3>`+its.map(i=>`<div class="it"><b>${esc(i.n)}</b><span class="pr"><small>GH₵</small>${i.p}</span>${i.d?`<p>${esc(i.d.replace(/ghs/gi,'GH₵').replace(/\bGH₵\s*(\d+)/g,'$1').replace(/(\d+) GH₵/g,'GH₵$1'))}</p>`:''}</div>`).join('')+'</div>';}
+ $('#list').innerHTML=h||'<p class="empty">Nothing matches that. Try another word, or ask us on WhatsApp.</p>';}
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=C===b.dataset.c?null:b.dataset.c;sideFor(C||GROUPS[D][0]);render()});
+$('#q').addEventListener('input',render);
+const HERO=[[['Breakfast','till 1pm.'],'Eggs your way, shakshuka, granola bowls and good coffee on Spintex Road.','See breakfast menu'],
+ [['Lunch with','your people.'],'Salads, ciabatta sandwiches, crêpes and pizza. Good for meetings and catching up.','See lunch menu'],
+ [['Dinner &','cocktails.'],'Sea bass, lamb racks, beef filet, then a cocktail. Open till 10pm.','See drinks menu']];
+function day(d,scroll){D=d;C=null;
+ $$('.pn').forEach(p=>p.classList.toggle('on',+p.dataset.d===d));const hc=$('.hcopy');if(innerWidth>900){hc.classList.add('fade');setTimeout(()=>{$('.pn.on').appendChild(hc);hc.classList.remove('fade')},scroll===false?0:380)}$$('.daytabs button,#daysw button').forEach(b=>b.classList.toggle('on',+b.dataset.d===d));
+ const H=HERO[d];$('#hl').innerHTML=H[0].map(x=>`<span>${x}</span>`).join('');$('#hp').textContent=H[1];$('#hmenu').textContent=H[2];
+ sideFor(GROUPS[d][0]);render();}
+$$('.pn').forEach(p=>p.addEventListener('click',()=>day(+p.dataset.d)));
+$$('.daytabs button,#daysw button').forEach(b=>b.addEventListener('click',()=>day(+b.dataset.d)));
+// Accra = GMT all year
+const now=new Date(),hr=now.getUTCHours()+now.getUTCMinutes()/60;
+const open=hr>=8&&hr<22;$('#when').classList.toggle('shut',!open);
+$('#whenTxt').textContent=open?(hr<21?'Open now · till 10pm':'Closing soon · till 10pm'):'Closed now · opens 8am';
+day(hr>=8&&hr<13?0:hr>=13&&hr<18?1:hr>=18&&hr<22?2:0,false);
+let n=0;MENU.forEach(c=>n+=c.items.length);$('.mh p').innerHTML=$('.mh p').innerHTML.replace('{N}',n);
+// booking card
+const dt=$('#dt');const t=new Date(now.getTime()+864e5);dt.value=t.toISOString().slice(0,10);dt.min=now.toISOString().slice(0,10);
+const pick=id=>$('#'+id+' .on').textContent;
+function card(){$('#cWho').textContent=$('#nm').value.trim()||'Your name';
+ const d=dt.value?new Date(dt.value+'T12:00'):null;$('#cDt').textContent=d?d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}):'Pick a day';
+ $('#cTm').textContent=$('#tm').value||'—';$('#cP').textContent=pick('ppl')+' people';$('#cO').textContent=pick('occ');}
+['nm','dt','tm'].forEach(i=>$('#'+i).addEventListener('input',card));
+['ppl','occ'].forEach(id=>$('#'+id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b));card()}));
+card();
+$('#bf').addEventListener('submit',e=>{e.preventDefault();const m=`Hello PEOPLE, I'd like to book a table.\nName: ${$('#nm').value.trim()||'-'}\nDate: ${$('#cDt').textContent}\nTime: ${$('#tm').value}\nPeople: ${pick('ppl')}\nOccasion: ${pick('occ')}`;
+ window.open('https://wa.me/233503332211?text='+encodeURIComponent(m),'_blank','noopener')});
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/peopleeatery-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
